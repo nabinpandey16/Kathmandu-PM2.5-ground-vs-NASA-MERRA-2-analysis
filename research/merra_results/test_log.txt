@@ -1,0 +1,11 @@
+test_block_correl_and_slope (test_merra_exploratory.Tests.test_block_correl_and_slope) ... ok
+test_holdout_unseen (test_merra_exploratory.Tests.test_holdout_unseen) ... ok
+test_hourly_midpoints (test_merra_exploratory.Tests.test_hourly_midpoints) ... ok
+test_monthly_threshold (test_merra_exploratory.Tests.test_monthly_threshold) ... ok
+test_ols_and_pearson (test_merra_exploratory.Tests.test_ols_and_pearson) ... ok
+test_pair_no_missing (test_merra_exploratory.Tests.test_pair_no_missing) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.110s
+
+OK
