@@ -1,0 +1,13 @@
+{
+  "raw_rows": 58591,
+  "invalid_timestamps": 1,
+  "valid_hourly": 58590,
+  "missing_or_negative_valid_timestamp": 0,
+  "first_utc": "2017-03-01 00:30:00+00:00",
+  "last_utc": "2023-11-06 05:30:00+00:00",
+  "sha256": "6cbb97968a5f44ca6cb51a1dc70538cf91039e0025c5e692ba166a94be682076",
+  "python": "3.12.16",
+  "day18": 2441,
+  "day24": 2440,
+  "seed": 2026
+}
