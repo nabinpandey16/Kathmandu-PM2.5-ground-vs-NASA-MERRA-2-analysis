@@ -1,0 +1,14 @@
+test_block (test_analysis.Checks.test_block) ... ok
+test_calendar (test_analysis.Checks.test_calendar) ... ok
+test_holdout_and_gap (test_analysis.Checks.test_holdout_and_gap) ... /opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/numpy/lib/_function_base_impl.py:3065: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[:, None]
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/numpy/lib/_function_base_impl.py:3066: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[None, :]
+ok
+test_missing_and_threshold (test_analysis.Checks.test_missing_and_threshold) ... ok
+test_timezone (test_analysis.Checks.test_timezone) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.289s
+
+OK
