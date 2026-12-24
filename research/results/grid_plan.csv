@@ -1,0 +1,9 @@
+station,latitude,longitude,site,domain,source,nominal_grid_lat,nominal_grid_lon
+Bhaisepati,27.6531,85.3023,Bhaisepati residential area office,Valley,DOE annual report 2024 table 1,27.5,85.0
+Bhaktapur,27.6738,85.4175,Sainik Aawasiya Mahavidyalaya,Valley,DOE annual report 2024 table 1,27.5,85.625
+Khumaltar,27.6467,85.3234,ICIMOD,Valley,DOE annual report 2024 table 1,27.5,85.625
+Kirtipur,27.6817,85.2893,DHM station TU,Valley,DOE annual report 2024 table 1,27.5,85.0
+Pulchowk,27.6826,85.3188,Pulchowk Campus,Valley,DOE annual report 2024 table 1,27.5,85.625
+Ratnapark,27.7,85.31,Shankhadhar Park,Valley,DOE annual report 2024 table 1,27.5,85.0
+Shankhapark,27.7328,85.3428,Shankapark,Valley,DOE annual report 2024 table 1,27.5,85.625
+Dhulikhel,,,,Comparator,coordinates pending,,
