@@ -51,3 +51,15 @@ After linear calibration against Embassy Maharajgunj, daily $\text{RMSE}$ drops 
 pip install -r requirements.txt
 jupyter notebook Kathmandu_PM25_Complete_Analysis.ipynb
 ```
+
+---
+
+## DOE station extension (2016–2025)
+
+I added [`DOE_Kathmandu_Valley_PM25_Analysis.ipynb`](DOE_Kathmandu_Valley_PM25_Analysis.ipynb), a separate, reproducible notebook for Department of Environment (DOE) daily PM2.5 measurements. It preserves my original Embassy/Phora Durbar versus NASA comparison and does **not** apply that Embassy calibration to other sites.
+
+The cleaned observational file is [`data/doe_kathmandu_valley_pm25_daily_2016_2025.csv`](data/doe_kathmandu_valley_pm25_daily_2016_2025.csv): **13,123 station-days from eight stations**, 2016–2025, with original source-period and worksheet provenance. I included Ratnapark, Bhaisepati, Bhaktapur, Pulchowk, Shankhapark, Khumaltar, Kirtipur (the 2021 TU sheet is treated as a possible Kirtipur-area continuation; verify exact site before longitudinal inference), and **Dhulikhel as a nearby comparison station, not a Kathmandu Valley station**. The older DOE workbooks have different layouts; the 2016–2020 extraction uses only PM2.5-labeled blocks.
+
+The notebook creates five PNG plots in `figures/`: observation coverage, raw daily records, monthly seasonal pattern, annual means subject to a **75% observed-day threshold**, and paired-date differences relative to Ratnapark. It also exports `data/doe_valley_annual_summary.csv` and `data/doe_valley_same_day_comparison.csv`. These plots are descriptive; missing days are not zero or interpolated, and differences are not causal estimates.
+
+**Run:** `pip install -r requirements.txt` then `jupyter notebook DOE_Kathmandu_Valley_PM25_Analysis.ipynb`, and run all cells from the repository root. To run the notebook with pandas Excel source processing separately, install `openpyxl` as needed; the notebook itself reads the cleaned CSV. See `data/source_inventory.csv` for the supplied DOE workbook provenance. For model validation beyond the earlier single-location Giovanni extraction, I would need station-specific MERRA-2 CNN-HAQAST grid estimates and quality flags; the DOE extension does **not** claim new NASA validation results.
